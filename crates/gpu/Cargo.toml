@@ -16,7 +16,7 @@ filmcraft-geom = { workspace = true }
 filmcraft-project = { workspace = true }
 filmcraft-render = { workspace = true }
 filmcraft-time = { workspace = true }
-wgpu = { version = "30", default-features = false, features = ["wgsl"] }
+wgpu = { version = "31", default-features = false, features = ["wgsl"] }
 log = { workspace = true }
 pollster = "1"
 rayon = { workspace = true }
@@ -25,6 +25,6 @@ rayon = { workspace = true }
 pollster = "1"
 filmcraft-export = { workspace = true }
 image = { version = "0.25", default-features = false, features = ["png"] }
-wgpu = { version = "30", features = ["wgsl", "metal", "vulkan", "dx12", "gles"] }
+wgpu = { version = "31", features = ["wgsl", "metal", "vulkan", "dx12", "gles"] }
 filmcraft-media = { workspace = true }
 filmcraft-time = { workspace = true }
